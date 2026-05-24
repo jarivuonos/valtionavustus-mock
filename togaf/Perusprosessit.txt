@@ -1,0 +1,55 @@
+   +---------------------------------------------------------------------------------+
+   |                     VALTIONAVUSTUKSEN ELINKAARIPROSESSI                        |
+   +---------------------------------+-----------------------------------------------+
+   | 1. Suunnittelu & Haku           | Avustusten koordinointi, hakuilmoitukset,     |
+   |                                 | hakemusten jättäminen                         |
+   +---------------------------------+-----------------------------------------------+
+   | 2. Käsittely & Päätöksenteko    | Hakemusten arviointi, pisteytys,              |
+   |                                 | viralliset valtionavustuspäätökset            |
+   +---------------------------------+-----------------------------------------------+
+   | 3. Maksatus & Seuranta          | Eräluonteiset maksatukset, edistymisraportit, |
+   |                                 | käytön seuranta                               |
+   +---------------------------------+-----------------------------------------------+
+   | 4. Valvonta & Tarkastus         | Tilintarkastusraportit, loppuselvitykset,     |
+   |                                 | takaisinperintäprosessit                      |
+   +---------------------------------+-----------------------------------------------+
+
+Vaihe 1: Suunnittelu ja hakumenettelyn käynnistäminen
+
+    Avainprosessi: Valtionavustuksen tarpeen määrittely, budjetointi ja hakuilmoituksen julkaisu.
+
+    Käyttötapaukset:
+
+        Myöntäjä: Luo uuden valtionavustushun ja määrittää sen kriteerit, budjetin ja liitevaatimukset.
+
+        Hakija: Selaa avoimia hakuja, tunnistautuu järjestelmään (Suomi.fi) ja aloittaa hakemuksen täyttämisen.
+
+Vaihe 2: Hakemusten käsittely ja päätöksenteko
+
+    Avainprosessi: Hakemusten arviointi, lausuntokierrokset ja virallisen valtionapupäätöksen tekeminen.
+
+    Käyttötapaukset:
+
+        Myöntäjä: Tarkistaa hakijan kelpoisuuden (esim. verovelat, yrityksen taustatiedot automaattirajapintojen kautta).
+
+        Myöntäjä: Pisteyttää tai arvioi hakemukset asiantuntijapaneelissa ja tekee hyväksymis- tai hylkäämispäätöksen esittelijämenettelyllä.
+
+Vaihe 3: Maksatus ja hankkeen seuranta
+
+    Avainprosessi: Varojen siirto saajalle ja hankkeen etenemisen valvonta.
+
+    Käyttötapaukset:
+
+        Hakija (Saaja): Tekee maksatushakemuksen (usein erissä) ja raportoi projektin välitavoitteiden täyttymisestä.
+
+        Myöntäjä: Hyväksyy maksatuspyynnön, joka siirtyy valtion keskitettyyn maksatusjärjestelmään (Kieku).
+
+Vaihe 4: Käytön valvonta, selvitys ja tarkastus
+
+    Avainprosessi: Loppuselvitysten tarkastaminen ja mahdollisten väärinkäytösten jälkivalvonta.
+
+    Käyttötapaukset:
+
+        Saaja: Jättää loppuselvityksen ja tilintarkastajan raportin siitä, miten rahat käytettiin.
+
+        Myöntäjä: Sulkee avustuksen tai käynnistää takaisinperintäprosessin, jos varoja on käytetty ehtojen vastaisesti.
